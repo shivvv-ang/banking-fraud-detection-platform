@@ -11,7 +11,7 @@ import java.util.Map;
 @RequiredArgsConstructor
 public class FraudDetectionEventConsumer {
 
-    private final  FraudDetectionService fraudeDetectionService;
+    private final  FraudDetectionService fraudDetectionService;
 
     /*
     * Listens to transaction.initiated topic
@@ -24,7 +24,7 @@ public class FraudDetectionEventConsumer {
         log.info("Received transaction for fraud Check : {}",payload.get("transactionId"));
 
         try{
-            fraudeDetectionService.checkTransaction(payload);
+            fraudDetectionService.checkTransaction(payload);
         }catch(Exception e){}
     }
 
